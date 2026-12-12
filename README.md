@@ -1,4 +1,3 @@
-<!-- fallback_ProofOfWorkCore_20261212230801_53605 -->
 
 # ProofOfWorkCore
 
